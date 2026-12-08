@@ -1,4 +1,5 @@
 daftarSitus678a = [
+"asyafaat.wordpress.com",
 "cynthiasuelarson.wordpress.com",
 "club-vulkandeluxe.com",
 "novarostudio.com",
