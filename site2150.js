@@ -1,4 +1,5 @@
 daftarSitus2150 = [
+'heir.dev',
 'darpannetwork.com',
 'indiafloristonline.com',
 'pakisuits.in',
