@@ -1,4 +1,5 @@
 daftarSitus141a = [
+"whitewhitewest.com",
 "thedriedfruit.sbs",
 "madcapcentral.com",
 "vtel.jo",
